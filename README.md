@@ -2,20 +2,20 @@
 
 ImagePost is a full-stack photo sharing web application but mainly focused on backend learning purpose. It features a modern, responsive user interface and a secure backend API. 
 
-## 🏗️ Architecture
+## Architecture
 
 This repository is organized as a monorepo containing both the frontend and backend applications:
 
 - **`/Frontend`**: React SPA built with Vite.
 - **`/Backend`**: Node.js & Express REST API powered by MongoDB.
 
-### 🌐 Frontend Technologies
+### Frontend Technologies
 - **React.js** (via Vite)
 - **React Router** for navigation
 - **Axios** for API requests (configured for cross-origin credentials)
 - **Context API** for centralized Authentication state management
 
-### ⚙️ Backend Technologies
+### Backend Technologies
 - **Node.js & Express.js**
 - **MongoDB & Mongoose** for the database modeling
 - **JWT (JSON Web Tokens)** stored in **HTTP-only Cookies** for secure, XSS-resistant authentication
@@ -23,7 +23,7 @@ This repository is organized as a monorepo containing both the frontend and back
 - **Multer** for multipart/form-data handling (image uploads)
 - **ImageKit** for image handling and optimization
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 - Node.js installed
@@ -69,5 +69,5 @@ cd Frontend
 npm run dev
 ```
 
-## 🔒 Security Best Practices
+## Security Best Practices
 This project has recently been refactored to implement modern web security standards. Specifically, authentication utilizes **HTTP-Only Cookies** instead of `localStorage` for JWT persistence. This drastically reduces the surface area for Cross-Site Scripting (XSS) attacks.
